@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | Dirt Kings Excavation</title>
+  <meta name="description" content="Learn about Dirt Kings Excavation: small residential crew, safety-first, transparent pricing." />
+  <meta property="og:title" content="About | Dirt Kings Excavation" />
+  <meta property="og:description" content="Learn about Dirt Kings Excavation: small residential crew, safety-first, transparent pricing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Dirt Kings Excavation home">
+      <img src="assets/logo.png" alt="Dirt Kings Excavation logo" class="logo" />
+      <span class="brand-text">Dirt Kings Excavation</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <button class="dropbtn">Services</button>
+        <div class="dropdown-content">
+          <a href="services/utilities.html">Utilities & Trenching</a>
+          <a href="services/grading.html">Grading & Pads</a>
+          <a href="services/backfill.html">Backfill & Compaction</a>
+          <a href="services/concrete.html">Concrete Work</a>
+          <a href="services/cleanouts.html">Lot Clearing & Clean-Outs</a>
+          <a href="services/index.html">View All Services</a>
+        </div>
+      </div>
+      <a href="projects.html">Projects</a>
+      <a href="equipment.html">Equipment & Capabilities</a>
+      <a href="service-area.html">Service Area</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="process-pricing.html">Process & Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="btn btn-accent">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+
+<section class="about">
+  <div class="container">
+    <h1>About Dirt Kings</h1>
+    <p>We’re a focused residential excavation team. We keep sites tidy, schedules predictable, and communication clear.</p>
+    <div class="grid-3">
+      <div class="card"><h3>Licensed & Insured</h3><p>We’ll list license/insurance details here when you’re ready.</p></div>
+      <div class="card"><h3>Safety & Locates</h3><p>811 locates verified before digging. Utility markings respected.</p></div>
+      <div class="card"><h3>Right-Sized Equipment</h3><p>We rent pro machines that fit your site, from tight lots to bigger cuts.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="brandline">
+      <img src="assets/logo.png" class="logo small" alt="" aria-hidden="true" />
+      <strong>Dirt Kings Excavation</strong>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="services/index.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="contact-footer"><strong>Call:</strong> <a href="tel:(360)-353-0829">(360)-353-0829</a> | <strong>Email:</strong> <a href="mailto:armstrongjohnathan@icloud.com">armstrongjohnathan@icloud.com</a></div>
+    <div class="legal">© <span id="year"></span> Dirt Kings Excavation. All rights reserved.</div>
+  </div>
+
+  <section class="quick-quote">
+    <div class="container">
+      <h3>Quick Quote</h3>
+      <form name="quick-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form">
+        <input type="hidden" name="form-name" value="quick-quote" />
+        <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+        <div class="form-grid">
+          <label> Name <input type="text" name="name" required></label>
+          <label> Email <input type="email" name="email" required></label>
+          <label> Phone <input type="tel" name="phone"></label>
+          <label> City / Address <input type="text" name="address"></label>
+          <label class="span-2"> What do you need? <input type="text" name="scope" placeholder="e.g., trench for water line, small slab, pad grading"></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Request Estimate</button>
+      </form>
+    </div>
+  </section>
+</footer>
+<script src="script.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
